@@ -53,7 +53,7 @@ flowchart LR
 ### 1. Clone and install
 
 ```bash
-cd William
+cd usman
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -124,9 +124,9 @@ Add to `.cursor/mcp.json` (see [`mcp_config.example.json`](mcp_config.example.js
 {
   "mcpServers": {
     "fastapi-docs-kb": {
-      "command": "/Users/you/William/.venv/bin/python",
+      "command": "/Users/you/usman/.venv/bin/python",
       "args": ["-m", "src.mcp_server"],
-      "cwd": "/Users/you/William",
+      "cwd": "/Users/you/usman",
       "env": { "...": "from .env" }
     }
   }
@@ -142,7 +142,7 @@ Same pattern under `claude_desktop_config.json` → `mcpServers`.
 ## Project layout
 
 ```
-William/
+usman/
 ├── sql/schema.sql          # pgvector table + match RPC
 ├── src/
 │   ├── ingest.py           # CLI ingestion
